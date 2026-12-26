@@ -6,6 +6,8 @@
 
 ### [Download for Windows](https://github.com/Hvidahorn/textor-fatorum-releases/releases/latest)
 
+Also on itch.io: [Textor Fatorum page](https://hvidahorn.itch.io/textor-fatorum).
+
 ![World map with pins, with a city's card open on the right](images/en/map.png)
 
 ## What it does

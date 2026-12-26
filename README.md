@@ -6,6 +6,8 @@
 
 ### [Скачать для Windows](https://github.com/Hvidahorn/textor-fatorum-releases/releases/latest)
 
+Приложение есть и на itch.io: [страница Textor Fatorum](https://hvidahorn.itch.io/textor-fatorum).
+
 ![Карта мира с пинами, справа открыта карточка города](images/karta.png)
 
 ## Что умеет
